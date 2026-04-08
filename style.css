@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body, html {
+    height: 100%;
+    background-color: #111;
+}
+
+.hero-section {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)), url('Ford Shelby Mustang 350GT.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    color: white;
+    padding: 30px 60px;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.nav-links a:hover {
+    color: #d97736;
+}
+
+.btn-nav {
+    background-color: #d97736;
+    color: white;
+    padding: 10px 24px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-nav:hover {
+    background-color: #b8622b;
+}
+
+.hero-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    margin-bottom: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: normal;
+    letter-spacing: 1px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    color: #e0e0e0;
+}
+
+.btn-main {
+    background-color: #d97736;
+    color: white;
+    padding: 15px 35px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: background 0.3s;
+}
+
+.btn-main:hover {
+    background-color: #b8622b;
+}
+
+/* Footer / Fitur & Newsletter */
+.hero-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.features ul {
+    list-style: none;
+}
+
+.features li {
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: #f0f0f0;
+}
+
+.newsletter {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.newsletter span {
+    font-size: 16px;
+}
+
+.newsletter input {
+    padding: 10px 15px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    background: transparent;
+    color: white;
+    outline: none;
+}
+
+.newsletter input::placeholder {
+    color: #ccc;
+}
+
+.newsletter button {
+    padding: 11px 20px;
+    background-color: white;
+    color: #333;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.newsletter button:hover {
+    background-color: #ddd;
+}
